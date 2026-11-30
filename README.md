@@ -79,7 +79,7 @@ image as `@path` instead (then it is scanned), or to paste it again behind `#all
 
 ## Install
 
-Straight from GitHub (you need read access to this repository):
+Straight from GitHub:
 
 ```
 claude plugin marketplace add Aka8sh3/pii-gate

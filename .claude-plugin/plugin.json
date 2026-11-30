@@ -1,0 +1,8 @@
+{
+  "name": "pii-gate",
+  "version": "0.2.0",
+  "description": "Local privacy gate for Claude Code: scans every prompt, its @file attachments (OCR of images, face detection) and files Claude reads for personal data with check-digit rules, a strict value mode and a self-learning text classifier; offers a local AI answer, redaction, or sending anyway.",
+  "author": { "name": "Akash" },
+  "keywords": ["privacy", "pii", "gdpr", "dsgvo", "local-ai", "ollama", "hook"],
+  "license": "MIT"
+}

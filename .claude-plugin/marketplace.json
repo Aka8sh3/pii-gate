@@ -1,0 +1,13 @@
+{
+  "name": "pii-gate",
+  "owner": { "name": "Akash" },
+  "description": "Local privacy gate for Claude Code prompts and file reads.",
+  "plugins": [
+    {
+      "name": "pii-gate",
+      "source": "./",
+      "description": "Scans prompts, attachments and file reads for personal data before they leave the PC; local AI / redact / allow choices.",
+      "version": "0.2.0"
+    }
+  ]
+}

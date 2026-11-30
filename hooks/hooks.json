@@ -1,0 +1,20 @@
+{
+  "description": "pii-gate: scans prompts, @file attachments and files Claude reads for personal data before they leave the PC; offers local AI, redaction or explicit approval.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run.sh\" prompt", "timeout": 300 }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Read|Grep|Glob|Bash",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run.sh\" pretool", "timeout": 120 }
+        ]
+      }
+    ]
+  }
+}
